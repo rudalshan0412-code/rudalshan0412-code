@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Han Kyungmin</h1>
-  <p><strong>NLP &nbsp;|&nbsp; Multimodal AI &nbsp;|&nbsp; Embodied &amp; Physical AI</strong></p>
+  <p><strong>NLP &nbsp;|&nbsp; VLA &nbsp;|&nbsp; Embodied &amp; Physical AI</strong></p>
 
 
   <p>
