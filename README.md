@@ -27,8 +27,8 @@
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[Transformer from Scratch](https://github.com/rudalshan0412-code/attention-is-all-you-need-pytorch)** | *Attention Is All You Need* tensor-level implementation without `nn.Transformer` (Multi-Head Attention, Positional Encoding, Causal/Padding Masking, Autoregressive Inference) & verification against PyTorch built-ins. | `PyTorch` |
-| **[NumPy Neural Network & CNN]([https://github.com/rudalshan0412-code/](https://github.com/rudalshan0412-code/Building-an-Artificial-Neural-Network-from-Scratch-using-NumPy))** | Forward & Backpropagation mathematically derived and implemented using pure NumPy (Dense, ReLU/Softmax, Cross-Entropy, Conv2D, MaxPooling) tested on a custom handwritten dataset. | `NumPy` |
-| **[Intent Classifier + RAG Chatbot]([https://github.com/rudalshan0412-code/YOUR_RAG_REPO](https://github.com/rudalshan0412-code/Intent_Classifier-RAG_Chatbot))** | Document Q&A pipeline combining a PyTorch Intent Classifier for query routing, Sentence Transformer embeddings, Vector Store retrieval, and LLM generation. | `PyTorch` `RAG` |
+| **[NumPy Neural Network & CNN]([https://github.com/rudalshan0412-code/](https://github.com/rudalshan0412-code/Building-an-Artificial-Neural-Network-from-Scratch-using-NumPy)** | Forward & Backpropagation mathematically derived and implemented using pure NumPy (Dense, ReLU/Softmax, Cross-Entropy, Conv2D, MaxPooling) tested on a custom handwritten dataset. | `NumPy` |
+| **[Intent Classifier + RAG Chatbot]([https://github.com/rudalshan0412-code/YOUR_RAG_REPO](https://github.com/rudalshan0412-code/Intent_Classifier-RAG_Chatbot)** | Document Q&A pipeline combining a PyTorch Intent Classifier for query routing, Sentence Transformer embeddings, Vector Store retrieval, and LLM generation. | `PyTorch` `RAG` |
 
 ---
 
