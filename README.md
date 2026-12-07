@@ -1,6 +1,3 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=180&section=header&text=Han%20Gyeongmin&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=NLP%20%7C%20Multimodal%20AI%20%7C%20Embodied%20%26%20Physical%20AI&descSize=15&descAlignY=62" width="100%" />
-</div>
 
 <div align="center">
   <a href="mailto:rudalshan0412@gmail.com">
